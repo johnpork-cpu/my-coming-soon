@@ -4,16 +4,6 @@
   "devCommand": "npm run dev",
   "installCommand": "npm install",
   "framework": "nextjs",
-  "regions": ["iad1"],
-  "env": {
-    "FLUXUS_DB_HOST": "@fluxus_db_host",
-    "FLUXUS_DB_USER": "@fluxus_db_user",
-    "FLUXUS_DB_PASSWORD": "@fluxus_db_password",
-    "FLUXUS_DB_NAME": "@fluxus_db_name",
-    "FLUXUS_DB_PORT": "@fluxus_db_port",
-    "FLUXUS_DB_SSL": "@fluxus_db_ssl",
-    "FLUXUS_JWT_SECRET": "@fluxus_jwt_secret",
-    "FLUXUS_ADMIN_KEY": "@fluxus_admin_key"
-  }
+  "regions": ["iad1"]
 }
 
