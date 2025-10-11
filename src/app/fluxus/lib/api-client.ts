@@ -1,10 +1,7 @@
 // Client-side API utility for Fluxus frontend
 
-// For production, use your API server URL
-// For development, use the Next.js API routes
-const API_BASE_URL = process.env.NODE_ENV === 'production' 
-  ? 'https://api.malatom.com/api/fluxus'  // IONOS API subdomain
-  : '/api/fluxus';  // Next.js API routes for development
+// Use relative API routes - works on Vercel with serverless functions
+const API_BASE_URL = '/api/fluxus';
 
 // Helper function to get auth token from cookies
 function getAuthToken(): string | null {
