@@ -1,0 +1,33 @@
+{
+  "name": "fluxus-api-server",
+  "version": "1.0.0",
+  "description": "Fluxus API server for IONOS hosting",
+  "main": "fluxus-server.js",
+  "scripts": {
+    "start": "node fluxus-server.js",
+    "dev": "nodemon fluxus-server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mysql2": "^3.6.5",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "fluxus",
+    "wellness",
+    "tracker",
+    "api",
+    "nodejs"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}

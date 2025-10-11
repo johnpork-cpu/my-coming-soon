@@ -1,0 +1,26 @@
+# Fluxus Environment Configuration
+# Copy this content to .env.local in your project root and fill in your actual values
+
+# Database Configuration (IONOS MySQL)
+FLUXUS_DB_HOST=your-mysql-host.ionos.com
+FLUXUS_DB_USER=your-database-username
+FLUXUS_DB_PASSWORD=your-database-password
+FLUXUS_DB_NAME=fluxus
+FLUXUS_DB_PORT=3306
+FLUXUS_DB_SSL=true
+
+# JWT Secret (generate a strong random string)
+FLUXUS_JWT_SECRET=your-super-secret-jwt-key-change-this-to-something-random
+
+# Admin Configuration
+FLUXUS_ADMIN_KEY=your-admin-key-for-approving-users
+
+# Example values (DO NOT USE IN PRODUCTION):
+# FLUXUS_DB_HOST=mysql123.ionos.com
+# FLUXUS_DB_USER=fluxus_user
+# FLUXUS_DB_PASSWORD=SecurePassword123!
+# FLUXUS_DB_NAME=fluxus
+# FLUXUS_DB_PORT=3306
+# FLUXUS_DB_SSL=true
+# FLUXUS_JWT_SECRET=my-super-secret-jwt-key-12345
+# FLUXUS_ADMIN_KEY=admin-approval-key-67890
