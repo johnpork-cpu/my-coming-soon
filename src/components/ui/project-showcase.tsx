@@ -13,6 +13,15 @@ const projects = [
     buttonText: "Private Beta",
   },
   {
+    name: "QuantGPT",
+    quote:
+      "A multi-model AI chat platform that lets users switch seamlessly between models from OpenAI, Google, xAI and many more within a single interface. It also enables side-by-side chat comparisons, making it easy to analyze and contrast model responses in real time.",
+    designation: "Node.js Project",
+    src: "/quantGPTPreview.png",
+    buttonText: "Visit Website",
+    link: "https://ai.malatom.com/quantgpt/",
+  },
+  {
     name: "AI Smart Email Assistant",
     quote:
       "An AI-powered tool that analyzes the tone of any email, summarizes it concisely, and suggests a professional response. It uses natural language processing with GPT-4 to understand and generate human-like replies instantly.",
@@ -29,14 +38,6 @@ const projects = [
     src: "/AIMeetingSummaryAssistantPreview.png",
     zip: "/projects/meeting-summary-assistant.zip",
     buttonText: "Download App",
-  },
-  {
-    name: "Coming Soon",
-    quote:
-      "A new exciting project is in the progess!",
-    designation: "Future Project",
-    src: "/AInext.png",
-    buttonText: "Coming Soon",
   },
 ];
 
